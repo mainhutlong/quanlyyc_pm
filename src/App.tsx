@@ -49,7 +49,7 @@ function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-const STATUS_OPTIONS: RequestStatus[] = ['Đã gửi', 'Đã tiếp nhận', 'Đang xử lý', 'Đã xử lý', 'Theo dõi'];
+const STATUS_OPTIONS: RequestStatus[] = ['Đã gửi', 'Đã tiếp nhận', 'Đang xử lý', 'Đã xử lý', 'Theo dõi', 'Không thể xử lý'];
 
 const STATUS_COLORS: Record<RequestStatus, string> = {
   'Đã gửi': 'bg-blue-100 text-blue-700 border-blue-200',
@@ -57,6 +57,7 @@ const STATUS_COLORS: Record<RequestStatus, string> = {
   'Đang xử lý': 'bg-amber-100 text-amber-700 border-amber-200',
   'Đã xử lý': 'bg-emerald-100 text-emerald-700 border-emerald-200',
   'Theo dõi': 'bg-purple-100 text-purple-700 border-purple-200',
+  'Không thể xử lý': 'bg-red-100 text-red-700 border-red-200',
 };
 
 const CHART_COLORS = ['#3b82f6', '#6366f1', '#f59e0b', '#10b981', '#a855f7'];
@@ -256,7 +257,7 @@ export default function App() {
             <div className="bg-indigo-600 p-2 rounded-lg">
               <LayoutDashboard className="w-5 h-5 text-white" />
             </div>
-            <h1 className="text-xl font-bold tracking-tight text-slate-900">TechSupport Manager</h1>
+            <h1 className="text-xl font-bold tracking-tight text-slate-900">Quản Lý Yêu Cầu Phần Mềm</h1>
           </div>
           <button
             onClick={() => {

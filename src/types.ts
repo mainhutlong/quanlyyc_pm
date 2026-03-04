@@ -1,4 +1,10 @@
-export type RequestStatus = 'Đã gửi' | 'Đã tiếp nhận' | 'Đang xử lý' | 'Đã xử lý' | 'Theo dõi';
+export type RequestStatus =
+  | 'Đã gửi'
+  | 'Đã tiếp nhận'
+  | 'Đang xử lý'
+  | 'Đã xử lý'
+  | 'Theo dõi'
+  | 'Không thể xử lý';
 
 export interface SupportRequest {
   id: number;
