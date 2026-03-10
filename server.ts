@@ -13,7 +13,7 @@ const mysqlConfig = {
   host: process.env.MYSQL_HOST || "localhost",
   port: Number(process.env.MYSQL_PORT) || 3306,
   user: process.env.MYSQL_USER || "root",
-  password: process.env.MYSQL_PASSWORD || "",
+  password: process.env.MYSQL_PASSWORD || "Tdujsc@1412",
   database: process.env.MYSQL_DB || "db_request",
 } as const;
 
@@ -81,7 +81,7 @@ async function initMySQL() {
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = 4000;
 
   app.use(express.json({ limit: '10mb' }));
 
